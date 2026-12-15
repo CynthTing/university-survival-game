@@ -1,7 +1,7 @@
 [
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/01_角色卡/01_學霸型.png",
-    "web": "/assets/characters/01.webp",
+    "web": "./assets/characters/01.webp",
     "size": [
       1024,
       1536
@@ -10,7 +10,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/01_角色卡/02_社交型.png",
-    "web": "/assets/characters/02.webp",
+    "web": "./assets/characters/02.webp",
     "size": [
       1024,
       1536
@@ -19,7 +19,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/01_角色卡/03_打工型.png",
-    "web": "/assets/characters/03.webp",
+    "web": "./assets/characters/03.webp",
     "size": [
       1024,
       1536
@@ -28,7 +28,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/01_角色卡/04_社團型.png",
-    "web": "/assets/characters/04.webp",
+    "web": "./assets/characters/04.webp",
     "size": [
       1024,
       1536
@@ -37,7 +37,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/01_角色卡/05_實習衝刺型.png",
-    "web": "/assets/characters/05.webp",
+    "web": "./assets/characters/05.webp",
     "size": [
       1024,
       1536
@@ -46,7 +46,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/01_角色卡/06_平衡生活型.png",
-    "web": "/assets/characters/06.webp",
+    "web": "./assets/characters/06.webp",
     "size": [
       1024,
       1536
@@ -55,7 +55,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/02_經驗徽章_小方塊/01_學霸筆記.png",
-    "web": "/assets/badges/01.webp",
+    "web": "./assets/badges/01.webp",
     "size": [
       1000,
       1000
@@ -64,7 +64,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/02_經驗徽章_小方塊/02_好人緣.png",
-    "web": "/assets/badges/02.webp",
+    "web": "./assets/badges/02.webp",
     "size": [
       1000,
       1000
@@ -73,7 +73,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/02_經驗徽章_小方塊/03_緊急預備金.png",
-    "web": "/assets/badges/03.webp",
+    "web": "./assets/badges/03.webp",
     "size": [
       1000,
       1000
@@ -82,7 +82,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/02_經驗徽章_小方塊/04_團隊默契.png",
-    "web": "/assets/badges/04.webp",
+    "web": "./assets/badges/04.webp",
     "size": [
       1000,
       1000
@@ -91,7 +91,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/02_經驗徽章_小方塊/05_職場抗壓.png",
-    "web": "/assets/badges/05.webp",
+    "web": "./assets/badges/05.webp",
     "size": [
       1000,
       1000
@@ -100,7 +100,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/02_經驗徽章_小方塊/06_作息規律.png",
-    "web": "/assets/badges/06.webp",
+    "web": "./assets/badges/06.webp",
     "size": [
       1000,
       1000
@@ -109,7 +109,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/03_主棋盤/主棋盤_三種卡槽_中央簡潔.png",
-    "web": "/assets/board/board.webp",
+    "web": "./assets/board/board.webp",
     "size": [
       1536,
       1024
@@ -118,7 +118,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/01_教授推薦參加比賽.png",
-    "web": "/assets/chance/01.webp",
+    "web": "./assets/chance/01.webp",
     "size": [
       2048,
       3072
@@ -127,7 +127,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/02_比賽得獎.png",
-    "web": "/assets/chance/02.webp",
+    "web": "./assets/chance/02.webp",
     "size": [
       2048,
       3072
@@ -136,7 +136,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/03_朋友介紹打工.png",
-    "web": "/assets/chance/03.webp",
+    "web": "./assets/chance/03.webp",
     "size": [
       2048,
       3072
@@ -145,7 +145,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/04_獲得獎學金.png",
-    "web": "/assets/chance/04.webp",
+    "web": "./assets/chance/04.webp",
     "size": [
       2048,
       3072
@@ -154,7 +154,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/05_教授願意加簽.png",
-    "web": "/assets/chance/05.webp",
+    "web": "./assets/chance/05.webp",
     "size": [
       2048,
       3072
@@ -163,7 +163,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/06_找到神隊友.png",
-    "web": "/assets/chance/06.webp",
+    "web": "./assets/chance/06.webp",
     "size": [
       2048,
       3072
@@ -172,7 +172,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/07_學長姐送二手課本.png",
-    "web": "/assets/chance/07.webp",
+    "web": "./assets/chance/07.webp",
     "size": [
       2048,
       3072
@@ -181,7 +181,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/08_實習面試成功.png",
-    "web": "/assets/chance/08.webp",
+    "web": "./assets/chance/08.webp",
     "size": [
       2048,
       3072
@@ -190,7 +190,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/09_免費講座.png",
-    "web": "/assets/chance/09.webp",
+    "web": "./assets/chance/09.webp",
     "size": [
       2048,
       3072
@@ -199,7 +199,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/10_社團認識新朋友.png",
-    "web": "/assets/chance/10.webp",
+    "web": "./assets/chance/10.webp",
     "size": [
       2048,
       3072
@@ -208,7 +208,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/11_老師佛心加分.png",
-    "web": "/assets/chance/11.webp",
+    "web": "./assets/chance/11.webp",
     "size": [
       2048,
       3072
@@ -217,7 +217,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/12_找到好修通識.png",
-    "web": "/assets/chance/12.webp",
+    "web": "./assets/chance/12.webp",
     "size": [
       2048,
       3072
@@ -226,7 +226,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/13_朋友請吃飯.png",
-    "web": "/assets/chance/13.webp",
+    "web": "./assets/chance/13.webp",
     "size": [
       2048,
       3072
@@ -235,7 +235,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/14_專題教授稱讚.png",
-    "web": "/assets/chance/14.webp",
+    "web": "./assets/chance/14.webp",
     "size": [
       2048,
       3072
@@ -244,7 +244,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/15_公司校園徵才.png",
-    "web": "/assets/chance/15.webp",
+    "web": "./assets/chance/15.webp",
     "size": [
       2048,
       3072
@@ -253,7 +253,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/16_成功考到證照.png",
-    "web": "/assets/chance/16.webp",
+    "web": "./assets/chance/16.webp",
     "size": [
       2048,
       3072
@@ -262,7 +262,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/17_課程取消一次.png",
-    "web": "/assets/chance/17.webp",
+    "web": "./assets/chance/17.webp",
     "size": [
       2048,
       3072
@@ -271,7 +271,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/18_意外找到興趣.png",
-    "web": "/assets/chance/18.webp",
+    "web": "./assets/chance/18.webp",
     "size": [
       2048,
       3072
@@ -280,7 +280,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/19_學長姐傳承考古題.png",
-    "web": "/assets/chance/19.webp",
+    "web": "./assets/chance/19.webp",
     "size": [
       2048,
       3072
@@ -289,7 +289,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/04_機會卡/20_今天什麼事都沒有.png",
-    "web": "/assets/chance/20.webp",
+    "web": "./assets/chance/20.webp",
     "size": [
       2048,
       3072
@@ -298,7 +298,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/01_睡過頭.png",
-    "web": "/assets/life/01.webp",
+    "web": "./assets/life/01.webp",
     "size": [
       1003,
       1568
@@ -307,7 +307,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/02_報告組員失蹤.png",
-    "web": "/assets/life/02.webp",
+    "web": "./assets/life/02.webp",
     "size": [
       1003,
       1568
@@ -316,7 +316,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/03_筆電壞掉.png",
-    "web": "/assets/life/03.webp",
+    "web": "./assets/life/03.webp",
     "size": [
       1003,
       1568
@@ -325,7 +325,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/04_錢包不見.png",
-    "web": "/assets/life/04.webp",
+    "web": "./assets/life/04.webp",
     "size": [
       1003,
       1568
@@ -334,7 +334,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/05_感冒.png",
-    "web": "/assets/life/05.webp",
+    "web": "./assets/life/05.webp",
     "size": [
       1003,
       1568
@@ -343,7 +343,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/06_被當一科.png",
-    "web": "/assets/life/06.webp",
+    "web": "./assets/life/06.webp",
     "size": [
       1003,
       1568
@@ -352,7 +352,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/07_選課沒選到.png",
-    "web": "/assets/life/07.webp",
+    "web": "./assets/life/07.webp",
     "size": [
       1003,
       1568
@@ -361,7 +361,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/08_老師突然點名.png",
-    "web": "/assets/life/08.webp",
+    "web": "./assets/life/08.webp",
     "size": [
       1003,
       1568
@@ -370,7 +370,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/09_報告忘記存檔.png",
-    "web": "/assets/life/09.webp",
+    "web": "./assets/life/09.webp",
     "size": [
       1003,
       1568
@@ -379,7 +379,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/10_室友半夜打遊戲.png",
-    "web": "/assets/life/10.webp",
+    "web": "./assets/life/10.webp",
     "size": [
       1003,
       1568
@@ -388,7 +388,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/11_打工臨時代班.png",
-    "web": "/assets/life/11.webp",
+    "web": "./assets/life/11.webp",
     "size": [
       2048,
       3072
@@ -397,7 +397,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/12_公車或火車跑掉.png",
-    "web": "/assets/life/12.webp",
+    "web": "./assets/life/12.webp",
     "size": [
       2048,
       3072
@@ -406,7 +406,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/13_分組抽到雷隊友.png",
-    "web": "/assets/life/13.webp",
+    "web": "./assets/life/13.webp",
     "size": [
       2048,
       3072
@@ -415,7 +415,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/14_跟朋友吵架.png",
-    "web": "/assets/life/14.webp",
+    "web": "./assets/life/14.webp",
     "size": [
       2048,
       3072
@@ -424,7 +424,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/15_分手.png",
-    "web": "/assets/life/15.webp",
+    "web": "./assets/life/15.webp",
     "size": [
       2048,
       3072
@@ -433,7 +433,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/16_期末週三科連考.png",
-    "web": "/assets/life/16.webp",
+    "web": "./assets/life/16.webp",
     "size": [
       2048,
       3072
@@ -442,7 +442,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/17_老師-這部分再修改一下。.png",
-    "web": "/assets/life/17.webp",
+    "web": "./assets/life/17.webp",
     "size": [
       2048,
       3072
@@ -451,7 +451,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/18_凌晨三點組員提議整個重做.png",
-    "web": "/assets/life/18.webp",
+    "web": "./assets/life/18.webp",
     "size": [
       2048,
       3072
@@ -460,7 +460,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/19_學校宣布停課.png",
-    "web": "/assets/life/19.webp",
+    "web": "./assets/life/19.webp",
     "size": [
       2048,
       3072
@@ -469,7 +469,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/05_人生卡/20_突然思考我到底為什麼要讀這個系？.png",
-    "web": "/assets/life/20.webp",
+    "web": "./assets/life/20.webp",
     "size": [
       2048,
       3072
@@ -478,7 +478,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/06_選擇事件卡/01_朋友揪你夜唱.png",
-    "web": "/assets/choice/01.webp",
+    "web": "./assets/choice/01.webp",
     "size": [
       1024,
       1536
@@ -487,7 +487,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/06_選擇事件卡/02_系學會邀請你當幹部.png",
-    "web": "/assets/choice/02.webp",
+    "web": "./assets/choice/02.webp",
     "size": [
       1024,
       1536
@@ -496,7 +496,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/06_選擇事件卡/03_獲得實習機會.png",
-    "web": "/assets/choice/03.webp",
+    "web": "./assets/choice/03.webp",
     "size": [
       1024,
       1536
@@ -505,7 +505,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/06_選擇事件卡/04_交換學生.png",
-    "web": "/assets/choice/04.webp",
+    "web": "./assets/choice/04.webp",
     "size": [
       1024,
       1536
@@ -514,7 +514,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/07_卡背與空白範本/人生卡_背面.png",
-    "web": "/assets/backs/life.webp",
+    "web": "./assets/backs/life.webp",
     "size": [
       960,
       1500
@@ -523,7 +523,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/07_卡背與空白範本/機會卡_背面.png",
-    "web": "/assets/backs/chance.webp",
+    "web": "./assets/backs/chance.webp",
     "size": [
       960,
       1500
@@ -532,7 +532,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/07_卡背與空白範本/選擇事件_空白卡面範本.png",
-    "web": "/assets/backs/template.webp",
+    "web": "./assets/backs/template.webp",
     "size": [
       960,
       1500
@@ -541,7 +541,7 @@
   },
   {
     "source": "source-assets/大學生求生記_完整放大字卡牌_獨立圖檔/07_卡背與空白範本/選擇事件卡_背面.png",
-    "web": "/assets/backs/choice.webp",
+    "web": "./assets/backs/choice.webp",
     "size": [
       960,
       1500
